@@ -2,6 +2,10 @@
 
 Senior Frontend & AI Engineer with 13+ years building production systems at scale. Currently leading frontend at FINRA (Angular + NgRx), previously architected component libraries at Home Depot adopted org-wide. All AI projects run on a single RTX 4090 — zero cloud API costs.
 
+## Currently Building
+
+**[Discuria](https://discuria.space)** — Daily critical thinking platform. Real-world news scenarios, 60-second evidence-based decisions, streaks, badges, and scoring. No algorithmic feeds, no behavioral tracking. Next.js, Supabase, 318 tests passing.
+
 ## Showcase Projects
 
 | Project | What It Does | Stack |
@@ -37,4 +41,4 @@ Angular · React · Next.js · TypeScript · NgRx · RxJS · Zustand · Tailwind
 
 ---
 
-Toronto, ON · deepchand89k@gmail.com
+Toronto, ON · deepchand89k@gmail.com · [discuria.space](https://discuria.space)
